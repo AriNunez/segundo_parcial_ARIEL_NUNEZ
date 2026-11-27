@@ -1,0 +1,6 @@
+Nombre producto		Cantidad	Subtotal
+-------------------------------------
+Impresora HP		3		$540001.8
+Mouse Logitech		3		$45000.0
+-------------------------------------
+TOTAL A PAGAR: $585001.8
